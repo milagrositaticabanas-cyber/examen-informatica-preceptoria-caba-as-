@@ -9,14 +9,17 @@ Inasistencias continuas o acumuladas: Aquellos que registran faltas consecutivas
 , quienes alcanzan límites críticos de inasistencias en el período (como 5 inasistencias en el bimestre o 10 a 20 faltas en el ciclo lectivo), o quienes incurren en inasistencias reiteradas que amenazan la continuidad pedagógica.
 Riesgo académico y desvinculación: Estudiantes con materias adeudadas, bajas calificaciones reiteradas o dificultades en el proceso de aprendizaje que comprometen la promoción del año.
 Trayectorias discontinuas y situaciones particulares: Alumnos que atraviesan procesos de reingreso o sobreedad, estudiantes con enfermedades prolongadas u hospitalización, alumnas embarazadas, madres o alumnos en condición de paternidad
-, y estudiantes con discapacidad que requieren Proyectos Pedagógicos Individuales (PPI) o acompañamientos específicos.
+, y estudiantes con discapacidad que requieren Proyectos Pedagógicos Individuales (PPI) o acompañamientos específicos
+.
 2. Acciones institucionales y pedagógicas correspondientes
 Frente a estas situaciones, el marco normativo establece un cambio de paradigma orientado al sostenimiento y revinculación escolar:
-Inexistencia de la figura de "alumno libre": El exceso de inasistencias no exime al estudiante de la presencialidad ni provoca su expulsión o pérdida definitiva de escolaridad; por el contrario, el estudiante debe continuar asistiendo a clases mientras la escuela activa dispositivos específicos de intensificación y recuperación.
+Inexistencia de la figura de "alumno libre": El exceso de inasistencias no exime al estudiante de la presencialidad ni provoca su expulsión o pérdida definitiva de escolaridad; por el contrario, el estudiante debe continuar asistiendo a clases mientras la escuela activa dispositivos específicos de intensificación y recuperación
+.
 Planes de acompañamiento y tutorías: Diseño e implementación de Planes Institucionales de Acompañamiento a las Trayectorias (PIAT) y planes personales de aprendizaje con el seguimiento del Profesor Acompañante de Trayectorias (PAT), preceptor y equipo directivo.
 Dispositivos de intensificación de aprendizajes: Organización de espacios de apoyo en contraturno, aulas de estudio asistido, trabajos integrados o rúbricas de evaluación en proceso, así como instancias obligatorias de acompañamiento durante recesos e instancias de diciembre y febrero/marzo.
 Intervención de equipos interdisciplinarios: Coordinación con el Departamento de Orientación Escolar (DOE), Equipos de Orientación Escolar (EOE) o Asistencia Socioeducativa (ASE)
-. En casos de inasistencias severas o vulneración de derechos, corresponde la articulación con el Consejo de Derechos de Niñas, Niños y Adolescentes (CDNNyA) u organismos locales de protección.
+. En casos de inasistencias severas o vulneración de derechos, corresponde la articulación con el Consejo de Derechos de Niñas, Niños y Adolescentes (CDNNyA) u organismos locales de protección
+.
 Desvinculación entre disciplina y calificación: Está estrictamente prohibido utilizar bajas calificaciones o la quita de regularidad como sanción disciplinaria; los aspectos de convivencia deben abordarse en el marco de los acuerdos escolares de convivencia.
 3. Comunicación con las familias y resguardo de la privacidad
 La relación con las familias debe estructurarse bajo canales formales y con estricta protección de los datos personales:
